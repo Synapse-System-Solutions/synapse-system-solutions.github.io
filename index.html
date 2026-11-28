@@ -341,8 +341,8 @@ html.has-cursor .svc-card.show{opacity:1}
 .promises{padding-block:clamp(90px,12vh,160px)}
 .prom-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 .prom{position:relative;border-radius:26px;background:var(--deep);padding:clamp(28px,3vw,46px);min-height:300px;display:flex;flex-direction:column;justify-content:space-between;gap:28px;overflow:hidden;isolation:isolate}
-.prom::before,.card::before{content:"";position:absolute;inset:0;background:radial-gradient(460px circle at var(--mx,50%) var(--my,50%),rgba(26,163,240,.22),transparent 60%);opacity:0;transition:opacity .45s;z-index:-1}
-.prom:hover::before,.card:hover::before{opacity:1}
+.prom::before{content:"";position:absolute;inset:0;background:radial-gradient(460px circle at var(--mx,50%) var(--my,50%),rgba(26,163,240,.22),transparent 60%);opacity:0;transition:opacity .45s;z-index:-1}
+.prom:hover::before{opacity:1}
 .prom svg{width:58px;height:58px}
 .prom .dr{stroke-dasharray:200;stroke-dashoffset:0}
 html.anim .prom .dr{stroke-dashoffset:200;transition:stroke-dashoffset 1.8s var(--ease) .2s}
@@ -350,58 +350,6 @@ html.anim .prom.in .dr{stroke-dashoffset:0}
 .prom h3{font-size:clamp(30px,3vw,52px)}
 .prom p{color:var(--soft);font-size:17px;max-width:42ch;margin-top:12px}
 @media (max-width:760px){.prom-grid{grid-template-columns:minmax(0,1fr)}.prom{min-height:0}}
-
-/* riyadh */
-.riyadh{padding-block:clamp(90px,12vh,170px);overflow:hidden}
-.riy-head{display:flex;justify-content:space-between;gap:24px 30px;align-items:end;flex-wrap:wrap;margin-bottom:56px}
-.riy-head h2{font-size:clamp(52px,7.2vw,138px)}
-.riy-head h2 .ar{color:var(--azure);font-weight:700;letter-spacing:0}
-.riy-head p{max-width:40ch;color:var(--soft);font-size:18px}
-.riy-strip{display:grid;grid-template-columns:1.2fr .85fr 1fr .9fr;gap:16px;align-items:start}
-.riy-strip figure{margin:0;overflow:hidden;border-radius:20px;position:relative;background:var(--deep)}
-.riy-strip figure:nth-child(1){aspect-ratio:4/5}
-.riy-strip figure:nth-child(2){aspect-ratio:3/4;margin-top:90px}
-.riy-strip figure:nth-child(3){aspect-ratio:4/5;margin-top:24px}
-.riy-strip figure:nth-child(4){aspect-ratio:3/4;margin-top:140px}
-.riy-strip img{position:absolute;left:0;top:-9%;width:100%;height:118%;object-fit:cover}
-.riy-strip figcaption{position:absolute;inset-inline-start:12px;bottom:12px;font-size:13px;color:#fff;background:rgba(4,7,15,.62);padding:7px 11px;border-radius:999px;max-width:calc(100% - 24px)}
-@media (max-width:760px){.riy-strip{grid-template-columns:repeat(2,minmax(0,1fr))}.riy-strip figure{margin-top:0!important}}
-
-/* labs */
-.labs{padding-block:clamp(90px,12vh,170px)}
-.labs-card{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:clamp(28px,5vw,84px);align-items:center;border-radius:34px;padding:clamp(26px,4vw,68px);background:radial-gradient(700px 420px at 85% 8%,rgba(26,163,240,.2),transparent 70%),var(--deep)}
-.tag{display:inline-flex;gap:8px;align-items:center;font-size:13px;padding:7px 13px;border-radius:999px;background:rgba(127,211,255,.12);color:var(--spark)}
-.tag i{width:6px;height:6px;border-radius:50%;background:var(--spark);animation:ping 2s infinite}
-.labs h2{font-size:clamp(46px,5.6vw,100px);margin:20px 0}
-.labs p{color:var(--soft);font-size:18px;max-width:42ch}
-.labs .fine{font-size:14px;color:var(--fog);margin-top:16px}
-.labs .btn{margin-top:30px}
-.smile{background:var(--void);border-radius:24px;padding:22px 22px 18px}
-.smile svg{width:100%;height:auto;display:block;border-radius:16px}
-.smile-ctl{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:14px;align-items:center;margin-top:14px;font-size:14px;color:var(--fog)}
-@media (max-width:900px){.labs-card{grid-template-columns:minmax(0,1fr)}}
-
-/* pricing */
-.pricing{padding-block:clamp(90px,12vh,170px)}
-.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;perspective:1400px}
-.card{position:relative;border-radius:28px;background:var(--deep);padding:36px;display:flex;flex-direction:column;gap:22px;min-height:540px;overflow:hidden;isolation:isolate}
-.card.feat{background:linear-gradient(165deg,#12409E 0%,#0A1430 62%);box-shadow:inset 0 0 0 1px rgba(127,211,255,.35)}
-.card .nm{font-size:18px;font-weight:500;color:var(--spark)}
-.card .pr{font:600 clamp(50px,4.6vw,80px)/1 var(--display);letter-spacing:-.035em}
-.card .pr small{font:500 16px var(--body);color:var(--fog);letter-spacing:0;margin-inline-start:6px}
-.card .was{font-size:15px;color:var(--soft);margin-top:-8px}
-.card ul{list-style:none;padding:0;margin:0;display:grid;gap:12px;font-size:16px;color:var(--soft)}
-.card li{display:flex;gap:12px}
-.card li::before{content:"";flex:none;width:6px;height:6px;border-radius:50%;background:var(--azure);margin-top:.6em}
-.card .btn{margin-top:auto;justify-content:center}
-.found{margin-top:16px;border-radius:28px;padding:28px 36px;display:flex;gap:28px;align-items:center;flex-wrap:wrap;background:rgba(127,211,255,.06)}
-.found h3{font-size:clamp(24px,2.2vw,34px)}
-.found p{color:var(--soft);max-width:64ch}
-.seats{display:flex;gap:10px}
-.seats i{width:18px;height:18px;border-radius:50%;background:var(--azure);animation:seat 2.4s ease-in-out infinite}
-.seats i:nth-child(2){animation-delay:.2s}.seats i:nth-child(3){animation-delay:.4s}.seats i:nth-child(4){animation-delay:.6s}.seats i:nth-child(5){animation-delay:.8s}
-@keyframes seat{50%{box-shadow:0 0 18px rgba(26,163,240,.9)}}
-@media (max-width:1000px){.cards{grid-template-columns:minmax(0,1fr)}.card{min-height:0}.card .btn{margin-top:8px}}
 
 /* faq */
 .faq{padding-block:clamp(90px,12vh,170px)}
@@ -442,8 +390,6 @@ form{display:grid;gap:18px}
 .foot{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:28px;align-items:center;margin-top:120px;padding-top:28px;border-top:1px solid var(--line);font-size:14px;color:var(--fog)}
 .foot nav{display:flex;gap:22px;flex-wrap:wrap;justify-content:center}
 .foot nav a:hover{color:var(--ice)}
-.credits{font-size:13px;color:var(--fog);margin-top:22px;max-width:150ch;line-height:1.6}
-.credits a{text-decoration:underline;text-underline-offset:2px}
 @media (max-width:900px){.cta-grid{grid-template-columns:minmax(0,1fr)}.foot{grid-template-columns:minmax(0,1fr);gap:18px}.foot nav{justify-content:flex-start}}
 
 
@@ -462,7 +408,6 @@ html[lang=ar] .split .wd{padding-block:.14em .2em;margin-block:-.14em -.2em}
 html[lang=ar] .manifesto p.big{line-height:1.5;word-spacing:normal}
 html[lang=ar] .bigline{font-size:clamp(56px,13vw,260px);line-height:1.3;word-spacing:normal}
 html[lang=ar] .mq .run{line-height:1.3;word-spacing:normal}
-html[lang=ar] .card .pr{line-height:1.2}
 @media (max-width:900px){html[lang=ar] .hero-title{font-size:clamp(32px,8.6vw,60px)}}
 html[dir=rtl] .marquee{direction:ltr}
 html[dir=rtl] .mq .run{direction:rtl}
@@ -517,7 +462,7 @@ if(l==="ar"){d.lang="ar";d.dir="rtl"}else{d.lang="en";d.dir="ltr"}})()</script>
   <div class="wrap nav-in">
     <a class="brand" href="#top" aria-label="Synapse System Solutions, back to top"><svg class="bm" aria-hidden="true"><use href="#mark"/></svg><svg class="bw bname" aria-hidden="true"><use href="#wordmark"/></svg></a>
     <nav class="nav-links" aria-label="Main">
-      <a href="#program">How it works</a><a href="#services">What we fix</a><a href="#labs">Labs</a><a href="#pricing">Pricing</a>
+      <a href="#program">How it works</a><a href="#services">What we fix</a>
     </nav>
     <div class="nav-right"><span class="nav-time">Riyadh <span data-clock>--:--:--</span></span><button class="lang" id="langBtn" type="button" lang="ar" aria-label="التبديل إلى العربية">عربي</button><a class="btn btn-signal magnetic" href="#contact">Book a free visit</a></div>
   </div>
@@ -721,51 +666,6 @@ if(l==="ar"){d.lang="ar";d.dir="rtl"}else{d.lang="en";d.dir="ltr"}})()</script>
     </div>
   </section>
 
-  <!-- RIYADH -->
-  <section class="riyadh" aria-labelledby="riyTitle">
-    <div class="wrap">
-      <div class="riy-head"><h2 id="riyTitle" data-reveal data-ar='صُنع في <span class="ar">الرياض.</span>'>Made in Riyadh. <span class="ar">سينابس</span></h2><p data-reveal>We work at your office, Sunday to Thursday, in Arabic and English. We know how a Riyadh company runs because we sit inside it.</p></div>
-      <div class="riy-strip">
-        <figure data-reveal><img src="img/masmak-castle.jpg" width="1600" height="1200" loading="lazy" alt="The walls and watchtower of Masmak Fortress in central Riyadh"><figcaption>Masmak Fortress</figcaption></figure>
-        <figure data-reveal><img src="img/souq-ushaiger-old-riyadh-1965.jpg" width="1920" height="1292" loading="lazy" alt="Souq Ushaiger in old Riyadh in 1965, with awnings, shoppers and early cars"><figcaption>Souq Ushaiger, 1965</figcaption></figure>
-        <figure data-reveal><img src="img/al-ammar-village-najdi-decorations.webp" width="1600" height="747" loading="lazy" alt="Triangular Najdi openings in a mud wall"><figcaption>Najdi walls, Al-Ammar</figcaption></figure>
-        <figure data-reveal><img src="img/riyadh-skyline.jpg" width="1920" height="1440" loading="lazy" alt="Riyadh at dusk seen from the Diplomatic Quarter, towers on the horizon"><figcaption>Riyadh at dusk</figcaption></figure>
-      </div>
-    </div>
-  </section>
-
-  <!-- LABS -->
-  <section class="labs" id="labs" aria-labelledby="labsTitle">
-    <div class="wrap">
-      <div class="labs-card">
-        <div>
-          <span class="tag"><i></i>Synapse Labs · in development</span>
-          <h2 id="labsTitle" class="split">Smile Preview</h2>
-          <p>A chair-side tool for orthodontic and dental clinics. Show a patient what their smile could look like before treatment starts. Arabic-first, built with clinicians.</p>
-          <p class="fine">A visual preview for consultations. It is not a diagnosis or a treatment plan.</p>
-          <a class="btn btn-ghost magnetic" href="#contact">Run a clinic? Talk to us<svg class="arr" aria-hidden="true"><use href="#arrow"/></svg></a>
-        </div>
-        <div class="smile" data-cursor="Drag">
-          <svg id="teeth" viewBox="0 0 320 190" role="img" aria-label="Illustration of teeth moving from crooked to aligned"></svg>
-          <div class="smile-ctl"><span>Today</span><input type="range" id="sRange" min="0" max="100" value="0" aria-label="Move from today to the preview"><span>Preview</span></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- PRICING -->
-  <section class="pricing" id="pricing" aria-labelledby="priceTitle">
-    <div class="wrap">
-      <div class="sec-head"><h2 id="priceTitle" class="split">Prices, in writing</h2><p data-reveal>No open-ended quotes. All prices in Saudi riyals, before VAT.</p></div>
-      <div class="cards">
-        <article class="card" data-reveal><span class="nm">Discovery visit</span><span class="pr">Free</span><ul><li>Sixty minutes at your office</li><li>NDA signed before we arrive</li><li>One real problem, named</li><li>No obligation to go further</li></ul><a class="btn btn-ghost magnetic" href="#contact">Book a visit</a></article>
-        <article class="card feat" data-reveal><span class="nm">Diagnostic</span><span class="pr">3,000<small>SAR</small></span><span class="was">Half-day focused version: SAR 1,500</span><ul><li>Two days on-site with your team</li><li>Written report, fixed scope and fixed price in 7 days</li><li>No fee if we name fewer than 3 problems you agree with</li><li>Credited in full to your build</li></ul><a class="btn btn-signal magnetic" href="#contact">Book a diagnostic<svg class="arr" aria-hidden="true"><use href="#arrow"/></svg></a></article>
-        <article class="card" data-reveal><span class="nm">Build and proof</span><span class="pr">12,000<small>SAR, from</small></span><ul><li>Built in 3 to 6 weeks, connected to your systems</li><li>Paid 30% at start, 40% at go-live</li><li>The last 30% only after 60 days of real use</li><li>60 days of support included, then from SAR 1,500 a month</li></ul><a class="btn btn-ghost magnetic" href="#contact">Start with a visit</a></article>
-      </div>
-      <div class="found" data-reveal><div class="seats" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div><div style="display:grid;gap:6px;min-width:0"><h3>Be one of five founding clients</h3><p>The full diagnostic for SAR 1,500 and 90 days of support instead of 60, until 31 March 2027. Later we'd ask for one reference call with a future client. We never publish your name.</p></div></div>
-    </div>
-  </section>
-
   <!-- FAQ -->
   <section class="faq" aria-labelledby="faqTitle">
     <div class="wrap faq-grid">
@@ -800,10 +700,9 @@ if(l==="ar"){d.lang="ar";d.dir="rtl"}else{d.lang="en";d.dir="ltr"}})()</script>
       </div>
       <footer class="foot">
         <a class="brand" href="#top" aria-label="Synapse System Solutions, back to top"><svg class="bm" aria-hidden="true"><use href="#mark"/></svg><svg class="bw" aria-hidden="true"><use href="#wordmark"/></svg></a>
-        <nav aria-label="Footer"><a href="#program">How it works</a><a href="#services">What we fix</a><a href="#labs">Labs</a><a href="#pricing">Pricing</a></nav>
+        <nav aria-label="Footer"><a href="#program">How it works</a><a href="#services">What we fix</a></nav>
         <span>Riyadh <span data-clock>--:--:--</span> · © 2026 Synapse System Solutions · Commercial registration in progress</span>
       </footer>
-      <p class="credits">Photographs via Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Masmak_castle.jpg">“Masmak castle”</a> by Baptiste Marcel, public domain; <a href="https://commons.wikimedia.org/wiki/File:Souq_Ushaiger_Old_Riyadh_1965.jpg">“Souq Ushaiger Old Riyadh 1965”</a> by @zmanjamel, public domain; <a href="https://commons.wikimedia.org/wiki/File:Al-Ammar_village_Najdi_decorations.webp">“Al-Ammar village Najdi decorations”</a> by Farisalfuhayd, CC0; <a href="https://commons.wikimedia.org/wiki/File:Riyadh_skyline.jpg">“Riyadh skyline”</a> by Thesadcactus, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>.</p>
     </div>
   </section>
 </main>
@@ -1150,38 +1049,12 @@ safe("services",()=>{
     const tf=`translate(${cx}px,${cy}px) translate(-50%,-55%) rotate(${rot}deg)`;cards.forEach(c=>{c.style.transform=tf})})();
 });
 
-/* ---------- spotlight + tilt ---------- */
+/* ---------- spotlight ---------- */
 safe("spot",()=>{
   if(!fine||reduce)return;
-  $$(".prom,.card").forEach(el=>{
-    el.addEventListener("pointerenter",()=>{if(el.classList.contains("card"))el.style.transition="transform .35s cubic-bezier(.16,1,.3,1)"});
-    el.addEventListener("pointermove",e=>{const r=el.getBoundingClientRect(),px=e.clientX-r.left,py=e.clientY-r.top;el.style.setProperty("--mx",px+"px");el.style.setProperty("--my",py+"px");
-      if(el.classList.contains("card"))el.style.transform=`rotateX(${(.5-py/r.height)*7}deg) rotateY(${(px/r.width-.5)*9}deg)`});
-    el.addEventListener("pointerleave",()=>{if(el.classList.contains("card"))el.style.transform=""});
+  $$(".prom").forEach(el=>{
+    el.addEventListener("pointermove",e=>{const r=el.getBoundingClientRect();el.style.setProperty("--mx",(e.clientX-r.left)+"px");el.style.setProperty("--my",(e.clientY-r.top)+"px")});
   });
-});
-
-/* ---------- Riyadh parallax ---------- */
-safe("parallax",()=>{
-  if(!anim)return;
-  $$(".riy-strip figure").forEach(f=>gsap.fromTo($("img",f),{yPercent:-6},{yPercent:6,ease:"none",scrollTrigger:{trigger:f,start:"top bottom",end:"bottom top",scrub:true}}));
-});
-
-/* ---------- smile preview ---------- */
-safe("smile",()=>{
-  const svg=$("#teeth"),rg=$("#sRange");if(!svg)return;
-  const UP=[22,25,29,35,35,29,25,22],LO=[20,22,24,27,27,24,22,20];
-  // per tooth: rotation, vertical and horizontal offset at "today"
-  const MU=[[-9,5,3],[12,-6,-4],[-7,7,2],[9,-3,-2],[-12,5,3],[7,-7,-3],[-14,3,4],[10,-5,-2]];
-  const ML=[[8,-4,2],[-10,6,-3],[6,-5,2],[-8,4,-2],[11,-6,3],[-6,5,-2],[9,-3,2],[-7,4,-3]];
-  const arch=(ws,y0,curve,mess,k,lower)=>{const tot=ws.reduce((a,b)=>a+b,0)+3*(ws.length-1);let x=160-tot/2,o="";
-    ws.forEach((w,i)=>{const cx=x+w/2,y=y0+curve*Math.pow((cx-160)/90,2),h=lower?w*1.3:w*1.45,top=lower?y:y-h;const[r,oy,ox]=mess[i];
-      o+=`<rect x="${(x+ox*k).toFixed(1)}" y="${(top+oy*k).toFixed(1)}" width="${w}" height="${h.toFixed(1)}" rx="${(w*.4).toFixed(1)}" fill="#F5F8FC" stroke="#C9D6E8" stroke-width="1.2" transform="rotate(${(r*k).toFixed(2)} ${(cx+ox*k).toFixed(1)} ${(lower?top:top+h).toFixed(1)})"/>`;x+=w+3});return o};
-  const draw=v=>{const k=1-v/100;svg.innerHTML=`<rect width="320" height="190" fill="#1A0B14"/>
-    <g>${arch(UP,84,-30,MU,k,false)}</g><g>${arch(LO,98,-26,ML,k,true)}</g>
-    <path d="M0 0V12Q160 74 320 12V0Z" fill="#E07C92"/><path d="M0 190V44Q160 216 320 44V190Z" fill="#E07C92"/>`;rg.style.setProperty("--f",v+"%")};
-  rg.addEventListener("input",()=>draw(+rg.value));draw(0);
-  if(anim)ScrollTrigger.create({trigger:"#labs",start:"top 55%",once:true,onEnter:()=>{const o={v:+rg.value};gsap.to(o,{v:100,duration:2.6,ease:"power2.inOut",onUpdate:()=>{rg.value=o.v;draw(o.v)}})}});
 });
 
 /* ---------- big CTA letters react to the cursor ---------- */

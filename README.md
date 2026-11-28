@@ -14,4 +14,3 @@ One static page (`index.html`) in English and Arabic: the **عربي / EN** butt
 
 - Libraries from cdnjs and unpkg: three.js r128, GSAP 3.12.5 with ScrollTrigger, Lenis 1.1.13.
 - Fonts: Clash Display and General Sans from Fontshare (ITF Free Font License); Alexandria and IBM Plex Sans Arabic from Google Fonts.
-- Photographs via Wikimedia Commons, credited in the page footer: "Masmak castle" by Baptiste Marcel (public domain), "Souq Ushaiger Old Riyadh 1965" by @zmanjamel (public domain), "Al-Ammar village Najdi decorations" by Farisalfuhayd (CC0), "Riyadh skyline" by Thesadcactus (CC BY-SA 4.0).
