@@ -8,6 +8,7 @@ One static page (`index.html`) in English and Arabic: the **عربي / EN** butt
 
 - All text, styles and scripts are in `index.html`. Arabic copy lives in the `T` dictionary near the top of the main script.
 - Before launch, fill in `CONTACT = {whatsapp:"", email:""}` in `index.html`. Until then the contact form only builds a message to copy.
+- The contact form sends to the backend in [`backend/`](backend/README.md) once `API_URL` in `index.html` is set to its deployed address.
 - Push to `main` and GitHub Pages republishes in about a minute.
 
 ## Credits

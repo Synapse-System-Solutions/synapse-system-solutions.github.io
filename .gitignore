@@ -1,0 +1,7 @@
+.DS_Store
+node_modules/
+
+# Secrets live only in .env files, never in git (GitHub Pages publishes every committed file)
+.env
+.env.*
+!.env.example
