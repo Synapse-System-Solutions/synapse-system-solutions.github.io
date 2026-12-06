@@ -14,4 +14,4 @@ One static page (`index.html`) in English and Arabic: the **عربي / EN** butt
 ## Credits
 
 - Libraries from cdnjs and unpkg: three.js r128, GSAP 3.12.5 with ScrollTrigger, Lenis 1.1.13.
-- Fonts: Clash Display and General Sans from Fontshare (ITF Free Font License); Alexandria and IBM Plex Sans Arabic from Google Fonts.
+- Fonts: Barlow (SIL Open Font License, `fonts/Barlow-OFL.txt`), self-hosted; Alexandria and IBM Plex Sans Arabic from Google Fonts.
