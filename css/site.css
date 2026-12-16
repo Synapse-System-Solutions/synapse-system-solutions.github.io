@@ -289,3 +289,112 @@ html[dir=rtl] input[type=range]::-webkit-slider-runnable-track{background:linear
 @media (max-width:420px){.bname{display:none}.nav .btn{padding:11px 16px;font-size:13px}.nav-right{gap:10px}}
 
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+
+/* ---- product cards: information scent, loss framing, stronger affordance ---------------- */
+.next .sec-head p{margin:14px 0 0;color:var(--soft);font-size:clamp(17px,1.5vw,21px);max-width:54ch}
+.next-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.next-card{min-height:0;padding:clamp(28px,2.7vw,42px);gap:16px;position:relative;overflow:hidden;isolation:isolate}
+.next-card::after{content:"";position:absolute;inset:0;z-index:-1;opacity:0;transition:opacity .5s var(--ease);
+  background:radial-gradient(420px 300px at var(--mx,50%) var(--my,50%),rgba(26,163,240,.20),transparent 62%)}
+.next-card:hover::after{opacity:1}
+.next-card:hover{transform:translateY(-8px);
+  box-shadow:inset 0 0 0 1px rgba(127,211,255,.5),0 26px 70px -30px rgba(26,163,240,.65)}
+.next-card h3{margin:0;font-size:clamp(27px,2.3vw,40px)}
+.next-say{margin:0;color:var(--soft);font-size:clamp(16px,1.25vw,18.5px);line-height:1.55;max-width:42ch}
+.next-rep{display:flex;gap:10px;align-items:flex-start;font-size:14px;line-height:1.45;color:var(--fog)}
+.next-rep i{flex:none;width:6px;height:6px;margin-top:.5em;border-radius:50%;background:var(--sand)}
+.next-go{margin-top:auto;padding-top:8px;display:inline-flex;align-items:center;gap:10px;
+  font-size:15px;font-weight:500;color:var(--spark);transition:color .3s,gap .3s var(--ease)}
+.next-go svg{width:18px;height:18px;transition:transform .4s var(--ease)}
+.next-card:hover .next-go{color:var(--azure);gap:16px}
+.next-card:hover .next-go svg{transform:translateX(4px)}
+html[dir=rtl] .next-go svg{transform:scaleX(-1)}
+html[dir=rtl] .next-card:hover .next-go svg{transform:scaleX(-1) translateX(4px)}
+@media (max-width:760px){.next-grid{grid-template-columns:minmax(0,1fr)}}
+
+/* ---- per-product CTA on the Products page ---------------------------------------------- */
+.prod-ask{display:inline-flex;align-items:center;gap:10px;margin-top:24px;font-size:15px;
+  font-weight:500;color:var(--spark);transition:color .3s,gap .3s var(--ease)}
+.prod-ask svg{width:17px;height:17px}
+.prod-ask:hover{color:var(--azure);gap:15px}
+html[dir=rtl] .prod-ask svg{transform:scaleX(-1)}
+
+
+/* ---- persuasion pass: next step, context chip, registration, sticky CTA --------------- */
+.cta-steps{list-style:none;margin:26px 0 0;padding:0;display:grid;gap:12px;counter-reset:s}
+.cta-steps li{display:flex;align-items:center;gap:13px;color:var(--soft);font-size:16px}
+.cs-n{flex:none;width:25px;height:25px;border-radius:50%;display:grid;place-items:center;
+  font-size:12.5px;font-weight:600;color:var(--spark);box-shadow:inset 0 0 0 1px var(--line);background:rgba(11,46,122,.3)}
+.about-chip{display:inline-flex;align-items:center;gap:10px;margin:0 0 20px;padding:9px 15px;
+  border-radius:100px;background:rgba(11,46,122,.4);box-shadow:inset 0 0 0 1px rgba(127,211,255,.3);
+  font-size:14px;color:var(--spark)}
+.about-chip i{flex:none;width:7px;height:7px;border-radius:50%;background:var(--azure)}
+.field label em{font-style:normal;color:var(--fog);font-weight:400}
+.cta-reg{margin:16px 0 0;font-size:13.5px;color:var(--fog);letter-spacing:.01em}
+.prod-next{display:flex;align-items:center;gap:10px;margin-top:30px;padding-top:22px;
+  border-top:1px solid var(--line);font-size:14.5px;color:var(--fog);transition:color .3s,gap .3s var(--ease)}
+.prod-next:hover{color:var(--spark);gap:15px}
+.prod-next svg{width:16px;height:16px}
+html[dir=rtl] .prod-next svg{transform:scaleX(-1)}
+.sticky-cta{position:fixed;left:0;right:0;bottom:0;z-index:40;display:none;padding:12px 16px calc(12px + env(safe-area-inset-bottom));
+  background:linear-gradient(180deg,transparent,rgba(4,7,15,.95) 38%);
+  transform:translateY(120%);transition:transform .45s var(--ease);pointer-events:none}
+.sticky-cta .btn{width:100%;justify-content:center;pointer-events:auto}
+.sticky-cta.show{transform:translateY(0)}
+@media (max-width:760px){.sticky-cta{display:block}}
+html.reduced .sticky-cta{transition:none}
+
+
+/* ---- de-box: hairline rules and type instead of gradient cards, glow and pills -------- */
+
+/* home product list: editorial rows, matching the Products page rhythm */
+.next-grid{display:block;grid-template-columns:none;gap:0;border-top:1px solid var(--line)}
+.next-card{display:grid;grid-template-columns:64px minmax(0,1.05fr) minmax(0,.95fr);
+  grid-template-rows:auto auto;gap:14px 44px;align-items:start;
+  min-height:0;padding:clamp(30px,3.4vw,46px) 0;border-bottom:1px solid var(--line);
+  border-radius:0;background:none;box-shadow:none;overflow:visible;
+  transition:border-color .35s}
+.next-card::after{display:none}
+.next-card:hover{transform:none;background:none;
+  box-shadow:none;border-bottom-color:rgba(127,211,255,.42)}
+.next-k{grid-column:1;grid-row:1 / 3;font-size:15px;font-weight:500;letter-spacing:.08em;
+  color:var(--fog);padding-top:.5em;transition:color .35s}
+.next-card:hover .next-k{color:var(--azure)}
+.next-card h3{grid-column:2;grid-row:1;margin:0;font-size:clamp(27px,2.6vw,44px);line-height:1.02}
+.next-rep{grid-column:2;grid-row:2;align-self:start}
+.next-say{grid-column:3;grid-row:1;max-width:38ch}
+.next-go{grid-column:3;grid-row:2;margin-top:0;padding-top:0;align-self:start}
+@media (max-width:860px){
+  .next-card{grid-template-columns:44px minmax(0,1fr);grid-template-rows:auto auto auto auto}
+  .next-k{grid-row:1 / 2}
+  .next-card h3{grid-column:2;grid-row:1}
+  .next-say{grid-column:2;grid-row:2;max-width:none}
+  .next-rep{grid-column:2;grid-row:3}
+  .next-go{grid-column:2;grid-row:4}
+}
+
+/* next step list: plain numerals on a rule, no circular badges */
+.cta-steps{gap:0;border-top:1px solid var(--line);margin-top:30px}
+.cta-steps li{gap:18px;align-items:baseline;padding:13px 0;border-bottom:1px solid var(--line)}
+.cs-n{width:auto;height:auto;border-radius:0;background:none;box-shadow:none;display:inline;
+  font-size:13px;font-weight:500;letter-spacing:.1em;color:var(--fog);font-variant-numeric:tabular-nums}
+
+/* context line: a rule, not a pill */
+.about-chip{display:block;margin:0 0 24px;padding:0 0 0 15px;border-radius:0;background:none;
+  box-shadow:none;border-left:2px solid var(--azure);font-size:14.5px;color:var(--spark)}
+.about-chip i{display:none}
+html[dir=rtl] .about-chip{padding:0 15px 0 0;border-left:0;border-right:2px solid var(--azure)}
+
+/* closing line: was clamp(64px,19vw,380px) — screen-filling. Still a statement, not a wall. */
+.bigline{font-size:clamp(50px,10.5vw,176px);letter-spacing:-.035em}
+html[lang=ar] .bigline{font-size:clamp(42px,8.4vw,132px)}
+
+/* the post-submit fallback panel: flat, ruled, not a floating navy card */
+.out{border-radius:0;background:none;padding:22px 0 0;border-top:1px solid var(--line);gap:14px}
+.out textarea{border-radius:0;background:rgba(10,20,48,.5);border:1px solid var(--line);
+  padding:14px;min-height:118px}
+
+/* products page closing block: rule and type, not a gradient panel */
+.prod-cta-in{padding:clamp(28px,3.4vw,44px) 0 0;border-radius:0;background:none;box-shadow:none;
+  border-top:1px solid var(--line);align-items:flex-end}
