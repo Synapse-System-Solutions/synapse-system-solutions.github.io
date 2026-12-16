@@ -398,3 +398,33 @@ html[lang=ar] .bigline{font-size:clamp(42px,8.4vw,132px)}
 /* products page closing block: rule and type, not a gradient panel */
 .prod-cta-in{padding:clamp(28px,3.4vw,44px) 0 0;border-radius:0;background:none;box-shadow:none;
   border-top:1px solid var(--line);align-items:flex-end}
+
+
+/* ---- sent: the confirmation takes the form's place ------------------------------------ */
+.sent{display:none}
+#cform.is-sent > :not(.sent){display:none!important}
+#cform.is-sent .sent{display:block;padding-top:4px}
+.sent-mark{display:block;width:64px;height:47px;margin-bottom:28px;color:var(--ice);--mk-ring:2.2;--mk-line:2}
+.sent-title{margin:0 0 14px;font-size:clamp(30px,2.8vw,46px);line-height:1.05;outline:none}
+.sent-body{margin:0;max-width:36ch;color:var(--soft);font-size:clamp(17px,1.4vw,20px);line-height:1.55}
+.sent-body bdi{color:var(--ice)}
+.sent-again{margin-top:32px;padding:0 0 5px;background:none;border:0;border-bottom:1px solid var(--line);
+  color:var(--spark);font:500 15px var(--body);cursor:pointer;transition:color .3s,border-color .3s}
+.sent-again:hover{color:var(--azure);border-color:var(--azure)}
+html.anim #cform.is-sent .sent{animation:sentIn .8s var(--ease) both}
+@keyframes sentIn{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+
+.sent-call{margin:12px 0 0;color:var(--soft);font-size:clamp(16px,1.25vw,18px)}
+.sent-call a{color:var(--ice);border-bottom:1px solid var(--line);transition:color .3s,border-color .3s}
+.sent-call a:hover{color:var(--azure);border-color:var(--azure)}
+
+/* status line: one line under the button, no panel */
+.out{padding:0;border-top:0;gap:0}
+#outMsg{margin:0;color:var(--soft);font-size:15px;line-height:1.55}
+#outMsg a{color:var(--ice);border-bottom:1px solid var(--line)}
+#outMsg a:hover{color:var(--azure);border-color:var(--azure)}
+
+.lead-call{color:var(--ice);border-bottom:1px solid var(--line);transition:color .3s,border-color .3s}
+.lead-call:hover{color:var(--azure);border-color:var(--azure)}
+/* a phone number never breaks across lines */
+.lead-call,.sent-call a,#outMsg a{white-space:nowrap}

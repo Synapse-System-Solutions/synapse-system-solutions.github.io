@@ -15,7 +15,7 @@ The **عربي / EN** button in the nav switches language and layout direction, 
 
 - Page text is in each page's HTML. Styles are in `css/site.css`, scripts in `js/site.js`. Arabic copy lives in the `T` dictionary near the top of `js/site.js`: add an entry for every new English string, keyed by the exact English text.
 - The header and footer are repeated in both pages: change both when you edit them.
-- Before launch, fill in `CONTACT = {whatsapp:"", email:""}` in `js/site.js`. Until then the contact form only builds a message to copy.
+- If a send fails, the form keeps what the visitor typed and shows one line offering to try again or call 055 001 3020. The number is set as `PHONE`/`TEL` in the form block of `js/site.js`.
 - The contact form sends to the backend in [`backend/`](backend/README.md) once `API_URL` in `js/site.js` is set to its deployed address.
 - Push to `main` and GitHub Pages republishes in about a minute.
 

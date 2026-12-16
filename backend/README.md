@@ -52,7 +52,7 @@ Submissions appear in the `contact_submissions` table; tick `handled` once you'v
 
 ## Connect the website
 
-In `../js/site.js`, set `API_URL` to the deployed address plus `/api/contact`, e.g. `https://synapse-backend.onrender.com/api/contact`. While it's empty, the form keeps today's copy-the-message behaviour. If the backend is down or slow to answer, the form falls back to that same copy box, so a visitor never loses their message.
+In `../js/site.js`, set `API_URL` to the deployed address plus `/api/contact`, e.g. `https://synapse-backend.onrender.com/api/contact`. If it's empty, or the backend is down or slow to answer, the form keeps what the visitor typed and offers to try again or call, so nobody loses their message.
 
 `ALLOWED_ORIGINS` must contain the site's address (`https://synapse-system-solutions.github.io`, plus your own domain if you add one), or browsers will block the request.
 

@@ -19,7 +19,7 @@
 <meta name="description" content="Synapse works on-site in Riyadh, finds where requests, approvals and documents stall, and builds the systems that move them.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;700&display=swap">
-<link rel="stylesheet" href="css/site.css?v=9985cce2">
+<link rel="stylesheet" href="css/site.css?v=2d58f7cc">
 <script>(function(){var d=document.documentElement,h=location.hash,l=null;d.classList.add("js");try{if(sessionStorage.getItem("syn-seen"))d.classList.add("seen")}catch(e){}try{if(matchMedia("(prefers-reduced-motion: reduce)").matches)d.classList.add("reduced")}catch(e){}
 if(/^#ar\b/.test(h))l="ar";else if(/^#en\b/.test(h))l="en";if(!l){try{l=localStorage.getItem("syn-lang")}catch(e){}}if(!l)l=/^ar\b/i.test(navigator.language||"")?"ar":"en";
 if(l==="ar"){d.lang="ar";d.dir="rtl"}else{d.lang="en";d.dir="ltr"}})()</script>
@@ -126,13 +126,13 @@ if(l==="ar"){d.lang="ar";d.dir="rtl"}else{d.lang="en";d.dir="ltr"}})()</script>
       <h2 class="bigline" id="ctaTitle" aria-label="What's stuck?">What's stuck?</h2>
       <div class="cta-grid">
         <div>
-          <p class="lead" data-reveal>Tell us where requests, approvals or documents get stuck. We reply within one working day and come to your office for sixty minutes.</p>
+          <p class="lead" data-reveal>Describe the problem, or the system you need. We'll build it. Write to us here, or call <a class="lead-call" href="tel:+966550013020" dir="ltr">055 001 3020</a>.</p>
           <ol class="cta-steps" data-reveal>
-            <li><span class="cs-n">1</span><span>You send this form</span></li>
-            <li><span class="cs-n">2</span><span>We reply within one working day</span></li>
-            <li><span class="cs-n">3</span><span>We sign an NDA, then visit for sixty minutes</span></li>
+            <li><span class="cs-n">1</span><span>You send a message or call us</span></li>
+            <li><span class="cs-n">2</span><span>We get back to you</span></li>
+            <li><span class="cs-n">3</span><span>We visit your office for sixty minutes</span></li>
           </ol>
-          <div class="cta-points" data-reveal><span><i></i>Riyadh, Sunday to Thursday</span><span><i></i>NDA signed before we arrive</span><span><i></i>Arabic and English</span></div>
+          <div class="cta-points" data-reveal><span><i></i>Riyadh, Sunday to Thursday</span><span><i></i>Arabic and English</span></div>
         </div>
         <form id="cform" novalidate data-reveal>
           <p class="about-chip" id="aboutChip" hidden><i></i><span id="aboutWhat"></span></p>
@@ -141,8 +141,9 @@ if(l==="ar"){d.lang="ar";d.dir="rtl"}else{d.lang="en";d.dir="ltr"}})()</script>
           <div class="field"><label for="fMsg">Where does work get stuck? <em>(optional)</em></label><textarea id="fMsg" maxlength="2000" placeholder="Example: purchase approvals take three days because they move through WhatsApp."></textarea></div>
           <div class="hp" aria-hidden="true"><label for="fWeb">Leave this empty</label><input id="fWeb" name="website" tabindex="-1" autocomplete="off"></div>
           <div><button class="btn btn-signal magnetic" type="submit">Request your free visit<svg class="arr" aria-hidden="true"><use href="#arrow"/></svg></button></div>
+          <div class="out" id="out" hidden aria-live="polite"><p id="outMsg"></p></div>
           <p class="cta-reg">Registered Saudi company · CR 7055631829</p>
-          <div class="out" id="out" hidden><p id="outMsg"></p><textarea id="outText" readonly aria-label="Your request"></textarea><div class="row"><button type="button" class="btn btn-ghost" id="copyBtn">Copy</button><span id="sendLinks"></span></div></div>
+          <div class="sent" id="sent" aria-live="polite"><svg class="sent-mark" aria-hidden="true"><use href="#mark"/></svg><h3 class="sent-title" id="sentTitle" tabindex="-1">Thank you. Your request reached us.</h3><p class="sent-body" id="sentBody"></p><p class="sent-call">You can also call us on <a href="tel:+966550013020" dir="ltr">055 001 3020</a>.</p><button type="button" class="sent-again" id="sentAgain">Send another request</button></div>
         </form>
       </div>
     </div>
@@ -167,6 +168,6 @@ if(l==="ar"){d.lang="ar";d.dir="rtl"}else{d.lang="en";d.dir="ltr"}})()</script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
 <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
-<script src="js/site.js?v=65cbda89"></script>
+<script src="js/site.js?v=9721fd53"></script>
 </body>
 </html>
